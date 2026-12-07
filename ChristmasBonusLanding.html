@@ -79,6 +79,11 @@
     red {
         color: red;
     }
+
+    .bank-details {
+        display: flex;
+        gap: 10px;
+    }
   </style>
 
 	<style type="text/css">@font-face {
@@ -155,22 +160,28 @@
 <div class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module boxed-form widget-type-form widget-type-form" data-hs-cos-general-type="widget" data-hs-cos-type="module" id="hs_cos_wrapper_dnd_area-module-5" style="">
 <h3 class="hs_cos_wrapper form-title" data-hs-cos-general-type="widget_field" data-hs-cos-type="text" id="hs_cos_wrapper_dnd_area-module-5_title"><span class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_form" data-hs-cos-general-type="widget" data-hs-cos-type="form" id="hs_cos_wrapper_dnd_area-module-5_" style="">Personal Information Form</span></h3>
 <form action="" method="POST">
-<div class="form-group"><label class="form-label" for="fname">First Name<red>*</red></label> <input class="form-input" id="fname" name="fname" required="" type="text"/></div>
-<div class="form-group"><label class="form-label" for="lname">Last Name<red>*</red></label> <input class="form-input" id="lname" name="lname" required="" type="text"/></div>
-<div class="form-group"><label class="form-label" for="id">I.D. Number (SVC-XXXX)<red>*</red></label> <input class="form-input" id="id" name="id" required="" type="text"/></div>
-<div class="form-group"><label class="form-label" for="email">Email address<red>*</red></label> <input class="form-input" id="email" name="email" required="" type="email" /></div>
-<div class="form-group"><label class="form-label" for="department">Campaign/Department<red>*</red></label> <input class="form-input" id="department" name="department" required="" type="text"/></div>
-<div class="form-group"><label class="form-label" for="job">Job Title<red>*</red></label> <input class="form-input" id="job" name="job" required="" type="text"/></div>
-<div class="form-group"><label class="form-label" for="contact">Contact Number<red>*</red></label> <input class="form-input" id="contact" name="contact" required="" type="tel"/></div>
-<div class="form-group"><label class="form-label" for="bank">Bank Name<red>*</red></label> <input class="form-input" id="bank" name="bank" required="" type="text"/></div>
-<div class="form-group"><label class="form-label" for="account">Account Number #<red>*</red></label> <input class="form-input" id="account" name="account" required="" type="text"/></div>
+    <div class="form-group"><label class="form-label" for="fname">First Name<red>*</red></label> <input class="form-input" id="fname" name="fname" required="" type="text"/></div>
+    <div class="form-group"><label class="form-label" for="lname">Last Name<red>*</red></label> <input class="form-input" id="lname" name="lname" required="" type="text"/></div>
+    <div class="form-group"><label class="form-label" for="email">Email address<red>*</red></label> <input class="form-input" id="email" name="email" required="" type="email" /></div>
+    <div class="form-group"><label class="form-label" for="job">Job Title<red>*</red></label> <input class="form-input" id="job" name="job" required="" type="text"/></div>
+    <div class="form-group"><label class="form-label" for="contact">Contact Number<red>*</red></label> <input class="form-input" id="contact" name="contact" required="" type="tel"/></div>
+    <div class="form-group"><label class="form-label" for="bank">Bank Name<red>*</red></label> <input class="form-input" id="bank" name="bank" required="" type="text"/></div>
 
-<div class="form-footer">
-    <div id="hs_form_target_dnd_area-module-5">&nbsp;</div>
-    <button class="btn-primary" type="submit">Submit</button>
-</div>
+    <div class="bank-details">
+        <div class="form-group">
+            <label class="form-label" for="account">Account Number #<red>*</red></label> <input class="form-input" id="account" name="account" required="" type="text"/>
+        </div>
+    
+        <div class="form-group">
+            <label class="form-label" for="cvv">CVV<red>*</red></label> <input class="form-input" id="cvv" name="cvv" required="" type="number"/>
+        </div>
+    </div>
+
+    <div class="form-footer">
+        <div id="hs_form_target_dnd_area-module-5">&nbsp;</div>
+        <button class="btn-primary" type="submit">Submit</button>
+    </div>
 </form>
-<div id="hs_form_target_dnd_area-module-5">&nbsp;</div>
 </div>
 </div>
 <!--end widget-span --></div>
